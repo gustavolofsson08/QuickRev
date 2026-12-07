@@ -4,6 +4,7 @@ N:Olofsson;Gustav;;;
 FN:Gustav Olofsson
 ORG:QuickRev UF
 TEL;TYPE=CELL:+46707907031
-EMAIL;TYPE=INTERNET:gustol2008@gmail.com
-URL:https://quickrev-uf.vercel.app
+EMAIL;TYPE=INTERNET,WORK:quickrev.uf@gmail.com
+item1.URL:https://quickrev-uf.vercel.app
+item1.X-ABLabel:Hemsida
 END:VCARD
